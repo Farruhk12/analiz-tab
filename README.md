@@ -18,7 +18,8 @@
 
 ## Деплой на GitHub Pages
 
-1. Создайте репозиторий на GitHub
-2. Добавьте секрет `GEMINI_API_KEY` в Settings → Secrets and variables → Actions
-3. Включите GitHub Pages в Settings → Pages (источник: GitHub Actions)
-4. Запушьте код — деплой запустится автоматически
+Репозиторий: **https://github.com/Farruhk12/analiz-tab**
+
+1. **Добавьте секрет** `GEMINI_API_KEY` в Settings → Secrets and variables → Actions
+2. **Включите GitHub Pages** в Settings → Pages → Source: GitHub Actions
+3. **Добавьте workflow** — создайте файл `.github/workflows/deploy.yml` (скопируйте из проекта) и запушьте. Если push не проходит из‑за прав токена, добавьте файл через веб-интерфейс GitHub (Add file → Create new file)
